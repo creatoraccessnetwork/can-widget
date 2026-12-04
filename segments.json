@@ -612,21 +612,12 @@
       "url": "https://www.creatoraccessnetwork.com/offers/kvMsfCRA/checkout",
       "decisions": [
         {
-          "title": "Business banking (pick one)",
+          "title": "Business banking",
           "rows": [
             {
               "n": "Mercury",
               "term": "Up to $400 in cash bonuses",
               "who": "New Mercury customers; deposit and spend thresholds apply"
-            },
-            {
-              "n": "Karat",
-              "term": "3 months of Premium free + $100 credit with a qualifying balance",
-              "who": "US LLC required, new clients",
-              "stage": [
-                "under100k",
-                "over100k"
-              ]
             }
           ]
         },
@@ -784,20 +775,6 @@
               "n": "ClearPath",
               "term": "25% off for 1 year",
               "who": "US-based, new and existing clients"
-            }
-          ]
-        },
-        {
-          "title": "Banking that earns interest",
-          "rows": [
-            {
-              "n": "Karat",
-              "term": "3 months of Premium free + $100 credit with a qualifying balance",
-              "who": "US LLC required, new clients",
-              "stage": [
-                "under100k",
-                "over100k"
-              ]
             }
           ]
         }
