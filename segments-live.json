@@ -468,20 +468,13 @@
   },
   "set-up": {
    "name": "Set up a business",
-   "partner_count": 5,
-   "total_exact": 4750,
-   "total_display": "$4,700+",
+   "partner_count": 4,
+   "total_exact": 4500,
+   "total_display": "$4,500+",
    "rows": {
     "Mercury": {
      "low": 400.0,
      "high": 400.0,
-     "open_ended": false,
-     "uncapped": false,
-     "counted": true
-    },
-    "Karat": {
-     "low": 250.0,
-     "high": 250.0,
      "open_ended": false,
      "uncapped": false,
      "counted": true
@@ -582,9 +575,9 @@
   },
   "tax": {
    "name": "Pay less tax",
-   "partner_count": 4,
-   "total_exact": 4350,
-   "total_display": "$4,300+",
+   "partner_count": 3,
+   "total_exact": 4100,
+   "total_display": "$4,100+",
    "rows": {
     "Valim": {
      "low": 2000.0,
@@ -603,13 +596,6 @@
     "ClearPath": {
      "low": 1500.0,
      "high": 1500.0,
-     "open_ended": false,
-     "uncapped": false,
-     "counted": true
-    },
-    "Karat": {
-     "low": 250.0,
-     "high": 250.0,
      "open_ended": false,
      "uncapped": false,
      "counted": true

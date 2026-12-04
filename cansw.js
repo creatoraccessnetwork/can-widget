@@ -742,7 +742,7 @@
   var RANK = [
     "Kajabi", "beehiiv", "Teachable", "Epidemic Sound", "Mighty Networks", "Mercury",
     "Fourthwall", "ShopYourLikes", "Wispr Flow", "Pop.store", "Hopp", "Nas.com",
-    "Karat", ".store", "Insense", "Elevate.io", "SendOwl", "Thematic", "Slipstream",
+     ".store", "Insense", "Elevate.io", "SendOwl", "Thematic", "Slipstream",
     "FYPM", "Creator Wizard", "Growth in Reverse", "Creators Guild of America",
     "Buy.Video", "Switcher Studios", "CreatorScore", "Roster", "Boring Stuff",
     "ClearPath", "EssentL Creator", "Unbound Legal", "Ratelle Law",
