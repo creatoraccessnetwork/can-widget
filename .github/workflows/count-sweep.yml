@@ -1,0 +1,42 @@
+name: Partner count sweep
+
+# SOP 15: when numbers.json changes on gh-pages, wait for Pages, then list every public page that still shows the
+# old partner count or savings string. Report only: it opens or updates one issue; a person edits the Kajabi blocks.
+on:
+  push:
+    branches: [gh-pages]
+    paths: [numbers.json]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Old and new numbers.json
+        run: |
+          git show HEAD~1:numbers.json > /tmp/old.json 2>/dev/null || echo '{}' > /tmp/old.json
+          cp numbers.json /tmp/new.json
+      - name: Wait for the Pages deploy and the edge cache
+        run: sleep 600
+      - name: Sweep the public pages
+        run: python3 scripts/count_sweep_ci.py /tmp/old.json /tmp/new.json --out /tmp/report.md
+      - name: Open or update the sweep issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const body = fs.readFileSync('/tmp/report.md', 'utf8');
+            const title = 'Partner count sweep: numbers.json changed on ' + new Date().toISOString().slice(0, 10);
+            const open = await github.rest.issues.listForRepo({ owner: context.repo.owner, repo: context.repo.repo, state: 'open', labels: 'count-sweep' });
+            if (open.data.length) {
+              await github.rest.issues.createComment({ owner: context.repo.owner, repo: context.repo.repo, issue_number: open.data[0].number, body });
+            } else {
+              await github.rest.issues.create({ owner: context.repo.owner, repo: context.repo.repo, title, body, labels: ['count-sweep'] });
+            }
